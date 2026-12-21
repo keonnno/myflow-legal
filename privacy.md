@@ -1,3 +1,8 @@
+---
+layout: default
+permalink: /privacy/
+---
+
 # MyFlow 개인정보처리방침
 
 **시행일자:** 2026년 12월 21일 (2026년 12월 21일 공고)
